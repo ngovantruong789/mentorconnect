@@ -10,9 +10,9 @@ function handleLogin(event) {
 
     sessionStorage.setItem("role", account.role);
     if(account.role === "mentor") {
-        window.location.href = "/public/home-mentor.html";
+        window.location.href = "home-mentor.html";
     }
     else {
-        window.location.href = "/public/home-student.html";
+        window.location.href = "home-student.html";
     }
 }
